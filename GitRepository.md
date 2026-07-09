@@ -1,34 +1,11 @@
-るりまプロジェクトの Git レポジトリについて
-===========================================
+# このページは移動しました
 
-  * [rurema/doctree](https://github.com/rurema/doctree)
-  * [rurema/bitclust](https://github.com/rurema/bitclust)
+るりまのプロジェクト文書は GitHub wiki から
+[doctree リポジトリの docs/](https://github.com/rurema/doctree/tree/master/docs) に移動しました（2026年7月）。
 
-## コミット
+このページの内容は以下にあります。今後の更新もそちらで行われます。
 
-push 権限のない人は Pull Request をしてください。詳しくは [[HowToContribute]] を参照してください。
-直接 push する権限が欲しい人は、やる気をアピールしてください。
+**→ https://github.com/rurema/doctree/blob/master/docs/GitRepository.md**
 
-## コミットメール
+この wiki の各ページは今後更新されません。周知期間の後、wiki は無効化される予定です。
 
-レポジトリにコミットがあるたびに、その差分をメールで受信できます。
-このコミットメールを受け取りたい人は、
-ruby-reference-manual-diff ML に参加してください。
-
-ruby-reference-manual-diff ML も QuickML で運営されているので、
-以下のアドレスにメールを送ると参加できます。
-
-```
-To: ruby-reference-manual-diff ＠ ml.fdiary.net
-Cc: null ＠ jp.rubyist.net
-```
-
-※ 「 ＠ 」は空白を削って「＠」を半角の「@」にしてください。
-
-また、null ＠ jp.rubyist.net は ML 登録専用のアドレスで、 誰もメールを受信しません。
-
-※2012/07/24 現在、上記のアドレスにメールを送信するとエラーメールが返ってくる事があります(原因は調査中です)。 お手数ですがその場合は時間を置いて再度送付をお願いします。
-
-## ITS 連携
-
-コミットログにIssueの番号などを書くと対応するIssueに対して参照を残したり、close したりできます。

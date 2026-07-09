@@ -1,17 +1,11 @@
-doctree モジュールのディレクトリ構造について
+# このページは移動しました
 
-```
-refm            リファレンスマニュアル
-refm/spec               Ruby言語仕様
-refm/api                クラスリファレンス
-refm/capi               C API リファレンス
-refm/news               リリースノート
-faq             FAQ
-faq/tk                  Ruby/Tk FAQ
-faq/trap                旧「Rubyの落とし穴」
-```
+るりまのプロジェクト文書は GitHub wiki から
+[doctree リポジトリの docs/](https://github.com/rurema/doctree/tree/master/docs) に移動しました（2026年7月）。
 
-* 旧「Rubyの文法」 + 旧「Ruby言語仕様」 →  新「Ruby言語仕様」
-* 旧「組み込みライブラリ」 + 旧「標準添付ライブラリ」 → 新「クラスリファレンス」
-* 旧「拡張ライブラリリファレンス」を統合
-* FAQ はリファレンスマニュアルから分離
+このページの内容は以下にあります。今後の更新もそちらで行われます。
+
+**→ https://github.com/rurema/doctree/blob/master/docs/DirectoryTree.md**
+
+この wiki の各ページは今後更新されません。周知期間の後、wiki は無効化される予定です。
+

@@ -1,14 +1,11 @@
-プロジェクトメンバー用の各種作業マニュアル
+# このページは移動しました
 
- * [[ReleaseProcess]](TODO)
-   * リリース時の作業について
- * [[Phase3WorkingScheme]]
-   * 現在進行中の第三段階の進めかたについて
- * [[Phase3ReviewProcess1]]
-   * レビューのやりかた (形式だけちゃんとできてればいいや編)
- * [[ReleasePackageHowTo]]
-   * リリースパッケージの使いかた
- * [[HowToRelease]]
-   * リリースパッケージの作り方とリリース方法
- * [[DischargingProcess]]
-   * 強制的に担当を交代する方法など
+るりまのプロジェクト文書は GitHub wiki から
+[doctree リポジトリの docs/](https://github.com/rurema/doctree/tree/master/docs) に移動しました（2026年7月）。
+
+このページの内容は以下にあります。今後の更新もそちらで行われます。
+
+**→ https://github.com/rurema/doctree/blob/master/docs/archive/WorkingProcess.md**
+
+この wiki の各ページは今後更新されません。周知期間の後、wiki は無効化される予定です。
+

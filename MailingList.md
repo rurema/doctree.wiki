@@ -1,31 +1,11 @@
-ruby-reference-manual メーリングリストについて。
+# このページは移動しました
 
-**QuickML の仕様により、長期間が投稿がなかったため消滅しました。**
-以下は古い情報です。
+るりまのプロジェクト文書は GitHub wiki から
+[doctree リポジトリの docs/](https://github.com/rurema/doctree/tree/master/docs) に移動しました（2026年7月）。
 
-プロジェクトに参加したい人は必ずメーリングリストに加入してください。
-メーリングリストのアドレスは ruby-reference-manual ＠ ml.fdiary.net です。
+このページの内容は以下にあります。今後の更新もそちらで行われます。
 
-## 参加方法
+**→ https://github.com/rurema/doctree/blob/master/docs/archive/MailingList.md**
 
-ruby-reference-manual メーリングリストは QuickML で運営されているので、
-以下のアドレスにメールを送れば参加できます。
+この wiki の各ページは今後更新されません。周知期間の後、wiki は無効化される予定です。
 
-```
-To: ruby-reference-manual ＠ ml.fdiary.net
-Cc: null ＠ jp.rubyist.net
-```
-
-※ いずれのアドレスも「 ＠ 」のまわりの空白を削り、
-全角「＠」を半角「@」に変換してください。
-
-上記の登録用メールからメーリングリストに配信されるので注意してください。
-
-また、null ＠ jp.rubyist.net は ML 登録専用のアドレスで、
-誰もメールを受信しません。
-
-## アーカイブ
-
-メーリングリストのアーカイブは以下の場所にあります。
-
-  * http://www.fdiary.net/ml/ruby-reference-manual/

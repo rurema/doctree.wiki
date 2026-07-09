@@ -1,19 +1,11 @@
-<dl>
-<dt>名前</dt>
-<dd>C API リファレンス</dd>
-<dt>URL</dt>
-<dd><a href="https://docs.ruby-lang.org/ja/latest/function/index.html">https://docs.ruby-lang.org/ja/latest/function/index.html</a></dd>
-<dt>代替 URL</dt>
-<dd><a href="http://doc.okkez.net/193/view/function/">http://doc.okkez.net/193/view/function/</a></dd>
-<dt>概要</dt>
-<dd>
-C API リファレンスは、拡張ライブラリや組み込み Ruby で用いる
-C 言語の API (関数やマクロ) を記述したリファレンスです。
-</dd>
-</dl>
+# このページは移動しました
 
-## 関連
+るりまのプロジェクト文書は GitHub wiki から
+[doctree リポジトリの docs/](https://github.com/rurema/doctree/tree/master/docs) に移動しました（2026年7月）。
 
-* [[ProjectTimeLine]]
-* [[ToDo]]
-* [[BitClust]]
+このページの内容は以下にあります。今後の更新もそちらで行われます。
+
+**→ https://github.com/rurema/doctree/blob/master/docs/CapiReferenceManual.md**
+
+この wiki の各ページは今後更新されません。周知期間の後、wiki は無効化される予定です。
+

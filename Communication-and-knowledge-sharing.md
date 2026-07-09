@@ -1,23 +1,11 @@
-るりまに関するコミュニケーション、情報共有をする場についてまとめます。
+# このページは移動しました
 
-## Wiki
-このWikiです。
+るりまのプロジェクト文書は GitHub wiki から
+[doctree リポジトリの docs/](https://github.com/rurema/doctree/tree/master/docs) に移動しました（2026年7月）。
 
-* ルール、ガイドラインなどすでに内容の固まったものを共有します
+このページの内容は以下にあります。今後の更新もそちらで行われます。
 
-## esa
-https://rurema.esa.io/
+**→ https://github.com/rurema/doctree/blob/master/docs/Communication-and-knowledge-sharing.md**
 
-下記の招待URLから参加できます
+この wiki の各ページは今後更新されません。周知期間の後、wiki は無効化される予定です。
 
-https://rurema.esa.io/team/invitations/member-003dab4dfc293b59bcdf01a2627024e6
-
-* ノウハウの共有の場
-* Just Idea段階の相談ごと
-
-## Gitter
-https://gitter.im/rurema-dev/Lobby
-
-* 雑な相談をする場。issueにするまでもない質問など
-
-https://gitter.im/rurema/bitclust と https://gitter.im/rurema/doctree も存在していて ACTIVITY が流れていますが、チャットは https://gitter.im/rurema-dev/Lobby を使っています

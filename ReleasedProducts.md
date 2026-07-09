@@ -1,15 +1,11 @@
-「Rubyリファレンスマニュアル刷新計画」でリリースされたものです。
+# このページは移動しました
 
-* パッケージ版
-  * リファレンスのコンパイル済みデータベース、簡易Webサーバ、refe2 が入っています。(使用方法: [[ReleasePackageHowTo]])
-* chm版
-  * リファレンスをchm形式にまとめたものです。
+るりまのプロジェクト文書は GitHub wiki から
+[doctree リポジトリの docs/](https://github.com/rurema/doctree/tree/master/docs) に移動しました（2026年7月）。
 
-## ダウンロード
+このページの内容は以下にあります。今後の更新もそちらで行われます。
 
-* スナップショットリリース (月一回程度)
-  * https://cache.ruby-lang.org/pub/ruby/doc/
-  * 日付が新しいものが最新です。
-* Webからの閲覧:
-  * http://doc.okkez.net/  (全バージョン一日一回更新)
-  * https://docs.ruby-lang.org/ja/
+**→ https://github.com/rurema/doctree/blob/master/docs/ReleasedProducts.md**
+
+この wiki の各ページは今後更新されません。周知期間の後、wiki は無効化される予定です。
+

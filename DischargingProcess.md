@@ -1,14 +1,11 @@
-DischargingProcess
-==================
+# このページは移動しました
 
-強制的に担当を交代する方法を説明します。
-[[ruby-reference-manual:2099](http://www.fdiary.net/ml/ruby-reference-manual/msg/2099)] 以降のスレッドを参照。
+るりまのプロジェクト文書は GitHub wiki から
+[doctree リポジトリの docs/](https://github.com/rurema/doctree/tree/master/docs) に移動しました（2026年7月）。
 
-0. done になってないライブラリで担当がついているライブラリを探す
-1. 奪いたいライブラリについて #@todo を全て無くすようなパッチを書く
-2. Pull Requestする
-3. 一週間待っても何も無ければPull Requestした人が refm/api/ASSIGN{,.low} を書き換えてコミットする
-4. 新担当がマージする
+このページの内容は以下にあります。今後の更新もそちらで行われます。
 
-これとは別に、一ヶ月以上放置されているパッチがある場合は、気付いた人があてることが出来る。
-ただし、この場合は担当は奪わなくても良い。
+**→ https://github.com/rurema/doctree/blob/master/docs/archive/DischargingProcess.md**
+
+この wiki の各ページは今後更新されません。周知期間の後、wiki は無効化される予定です。
+

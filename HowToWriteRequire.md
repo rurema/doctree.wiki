@@ -1,25 +1,11 @@
-## リファレンスマニュアルにおける require の書き方
+# このページは移動しました
 
-ルールは以下のふたつです。
+るりまのプロジェクト文書は GitHub wiki から
+[doctree リポジトリの docs/](https://github.com/rurema/doctree/tree/master/docs) に移動しました（2026年7月）。
 
-* 同じ名前のライブラリのみを require には書きます。たとえば、kconv ライブラリは nkf ライブラリを require していますが、kconv.rd に「require nkf」と書いてはいけません。もうひとつ例を挙げると、webrick.rd の require に書いて良いライブラリは webrick/* だけです。
-* ライブラリとして使われることのないファイルは、require には書きません。たとえば、optparse ライブラリはoptparse/version を require していますが、これは内部で使われているだけのファイルなので、optparse.rd に書いてはいけません。
+このページの内容は以下にあります。今後の更新もそちらで行われます。
 
-## require の目的
+**→ https://github.com/rurema/doctree/blob/master/docs/HowToWriteRequire.md**
 
-ひとつめ。
+この wiki の各ページは今後更新されません。周知期間の後、wiki は無効化される予定です。
 
-ユーザが、あるライブラリを require したときに使えるクラスの一覧を出す
-ためです。例えば require 'tk' と書いたら tk ライブラリの一連のクラス
-はすべて使えるようになるわけですが、src/tk.rd 自体にはその一部しか書
-いてありません。つまり、tk 以下のライブラリのページを全部見ないと使える
-クラスがわからないわけです。それでは不便なので、require を書いといて、
-自動的にクラス一覧を計算できるようにしよう、ということです。
-
-ふたつめ。
-
-あるクラスを使いたいとき、どのライブラリを require すればいいか示すためです。
-例えば Test::Unit::TestCase が使いたいと思ったとき、所属するライブラリは
-test/unit/testcase だけれども、実際には test/unit を require するのが
-普通です。その「普通 require するライブラリ」を計算するためには require
-を書いておく必要があります。

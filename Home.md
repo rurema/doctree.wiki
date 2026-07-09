@@ -1,50 +1,11 @@
-Rubyリファレンスマニュアル (通称るりま) 刷新計画のページへようこそ。
+# この wiki は docs/ に移動しました
 
-このプロジェクトの目標は、Ruby の安定版リリースをベースとした完全なリファレンスマニュアルをリリースすることです。
+るりまのプロジェクト文書は、この GitHub wiki から
+[doctree リポジトリの docs/ ディレクトリ](https://github.com/rurema/doctree/tree/master/docs) に移動しました（2026年7月）。
 
-## リリース
+- ページ一覧: [docs/README.md](https://github.com/rurema/doctree/blob/master/docs/README.md)
+- 貢献の入口: [CONTRIBUTING.md](https://github.com/rurema/doctree/blob/master/CONTRIBUTING.md)
+- リファレンス本体の編集は doctree の `manual/` 配下（Markdown）で行います
 
-本プロジェクトの成果物は以下のページでRubyの公式リファレンスとして公開されています。<br/>
-内容は一日に一回、githubリポジトリの内容と同期されます。
+この wiki の各ページは今後更新されません。周知期間の後、wiki は無効化される予定です。
 
-* https://docs.ruby-lang.org/ja/ 
-
-ダウンロード等は[[ReleasedProducts]]からどうぞ。
-
-## プロジェクト全体に関して
-
-<dl>
-<dt>[[ProjectGoal]]</dt>
-<dd>プロジェクトの目標</dd>
-<dt>[[HowToJoin]]</dt>
-<dd>プロジェクトに参加するには</dd>
-<dt>[[HowToContribute]]</dt>
-<dd>プロジェクトに貢献するには</dd>
-<dt>[[WorkingProcess]]</dt>
-<dd>各種作業マニュアル</dd>
-<dt>[[License]]</dt>
-<dd>ライセンス</dd>
-<dt>[[Committers]]</dt>
-<dd>コミッタ一覧</dd>
-<dt>[[ThirdPartyTools]]</dt>
-<dd>るりまプロジェクトの外での活用事例</dd>
-</dl>
-
-## よく使うページへのショートカット
-
-  - [[DirectoryTree]]
-  - [[ReferenceManualFormatDigest]]
-    - [[ClassReferenceManualFormat]]
-    - [[HowToWriteMethodEntry]]
-  - [[BitClust]]
-  - [[HowToInstallRubys]]
-    - [[HowToInstallRubysWindows]]
-    - [[HowToInstallRubysUnixRbenv]]
-  - [[GitRepository]]
-  - [[Tutorial]]
-  - [[Communication-and-knowledge-sharing]]
-  - [[HowToRelease]]
-
-## System Pages
-
-  - [[SitePolicy]]

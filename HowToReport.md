@@ -1,8 +1,8 @@
-チケットを登録する方法を説明します。
+# このページは統合されました
 
-1. https://github.com/ でアカウントを作成する
-2. https://github.com/ にログインする
-3. https://github.com/rurema/doctree/issues/new を開いて色々書きます
-   * 題名は他のIssueを参考にわかりやすく書いてください
-   * 本文も他のIssueを参考にわかりやすく書いてください(Pull Requestだとなお良いです)
-   * ファイルには、スクリーンショットなどIssueに添付したいファイルを指定してください
+このページの内容は doctree リポジトリの
+[CONTRIBUTING.md](https://github.com/rurema/doctree/blob/master/CONTRIBUTING.md) および
+[docs/README.md](https://github.com/rurema/doctree/blob/master/docs/README.md) に統合されました（2026年7月）。
+
+この wiki の各ページは今後更新されません。周知期間の後、wiki は無効化される予定です。
+

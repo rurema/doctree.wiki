@@ -1,30 +1,8 @@
-プロジェクト関連のリソース
+# このページは統合されました
 
-## ruby-reference-manual メーリングリスト
+このページの内容は doctree リポジトリの
+[CONTRIBUTING.md](https://github.com/rurema/doctree/blob/master/CONTRIBUTING.md) および
+[docs/README.md](https://github.com/rurema/doctree/blob/master/docs/README.md) に統合されました（2026年7月）。
 
-プロジェクトに参加したい人は必ずメーリングリストに加入してください。
-加入方法などは [[MailingList]] に書いてあります。
+この wiki の各ページは今後更新されません。周知期間の後、wiki は無効化される予定です。
 
-## プロジェクトのサイト
-
-このプロジェクトで作成したリファレンスマニュアルは、
-http://docs.ruby-lang.org に置いています。
-
-## 整備するもの
-
-このプロジェクトでは以下の二つを整備します。
-
-  * リファレンスマニュアル本体 (ドキュメント)
-  * それを表示したり変換したり検索したりするツール ([[BitClust]])
-
-いずれも Git レポジトリに保管されています。
-プロジェクトメンバーは、必ずこの二つを両方とも入手しておいてください。
-レポジトリの詳しい内容や、
-チェックアウト方法などは [[GitRepository]] のページに書いてあります。
-
-## 作業手順
-
-プロジェクト全体の流れについては [[ProjectTimeLine]] を見てください。
-
-現在はメンテナンスフェイズです。
-ただし、作業内容は第 3 段階のときと、よく似ているので [[Phase3WorkingScheme]] を読んでください。
